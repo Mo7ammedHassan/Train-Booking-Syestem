@@ -1,0 +1,14 @@
+ADMIN USER STORY
+get journey with Arrival and Departure
+get journey with Arrival and Departure and time 
+get journey number of journey
+عايز اقدر اسجل كامستخدم جديد (register)
+عايز اسجل وانا عندي حساب (login)
+عايز اعيد كلمة المرور (Reset password)
+عايز ادور على القطورات  بمكان طلوعي ووصولي 
+وعايز ادور على الرحلات بمكان طلوعي ووصولي و وقت طلوعي 
+عايز على رحلة ادور برقم الرحلة 
+عايز احجز تذكره 
+عايز القى كل التذاكر الي حجزتها 
+عايز لو دوست على تذكره تظهرلي تفاصيلها 
+عايز الغي تذكرة

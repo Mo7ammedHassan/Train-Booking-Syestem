@@ -1,0 +1,4460 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "train Booking System",
+    "version": "1.0.0",
+    "contact": {}
+  },
+  "servers": [
+    {
+      "url": "http://localhost:5000"
+    },
+    {
+      "url": "{{URL}}"
+    }
+  ],
+  "paths": {
+    "/auth/register": {
+      "post": {
+        "tags": [
+          "auth"
+        ],
+        "summary": "register",
+        "description": "register",
+        "operationId": "register",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "email": {
+                    "type": "string",
+                    "example": "mohamadhassan57546@gmail.com"
+                  },
+                  "name": {
+                    "type": "string",
+                    "example": "Mohammed Hassan"
+                  },
+                  "nationalId": {
+                    "type": "string",
+                    "example": "12345678912345"
+                  },
+                  "password": {
+                    "type": "string",
+                    "example": "Abc123$!"
+                  },
+                  "phone": {
+                    "type": "string",
+                    "example": "phone"
+                  }
+                }
+              },
+              "examples": {
+                "register": {
+                  "value": {
+                    "email": "mohamadhassan57546@gmail.com",
+                    "name": "Mohammed Hassan",
+                    "nationalId": "12345678912345",
+                    "password": "Abc123$!",
+                    "phone": "phone"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "register",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "email": {
+                      "type": "string",
+                      "example": "mohamadhassan57546@gmail.com"
+                    },
+                    "name": {
+                      "type": "string",
+                      "example": "Mohammed Hassan"
+                    },
+                    "nationalId": {
+                      "type": "string",
+                      "example": "12345678912345"
+                    },
+                    "phone": {
+                      "type": "string",
+                      "example": "phone"
+                    }
+                  }
+                },
+                "examples": {
+                  "register": {
+                    "value": {
+                      "email": "mohamadhassan57546@gmail.com",
+                      "name": "Mohammed Hassan",
+                      "nationalId": "12345678912345",
+                      "phone": "phone"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/auth/login": {
+      "post": {
+        "tags": [
+          "auth"
+        ],
+        "summary": "login",
+        "description": "login",
+        "operationId": "login",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "email": {
+                    "type": "string",
+                    "example": "mohamadhassan57546@gmail.com"
+                  },
+                  "password": {
+                    "type": "string",
+                    "example": "Abc123$!"
+                  }
+                }
+              },
+              "examples": {
+                "login": {
+                  "value": {
+                    "email": "mohamadhassan57546@gmail.com",
+                    "password": "Abc123$!"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "login",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "email": {
+                      "type": "string",
+                      "example": "mohamadhassan57546@gmail.com"
+                    },
+                    "name": {
+                      "type": "string",
+                      "example": "Mohammed Hassan"
+                    },
+                    "nationalId": {
+                      "type": "string",
+                      "example": "12345678912345"
+                    },
+                    "phone": {
+                      "type": "string",
+                      "example": "phone"
+                    }
+                  }
+                },
+                "examples": {
+                  "login": {
+                    "value": {
+                      "email": "mohamadhassan57546@gmail.com",
+                      "name": "Mohammed Hassan",
+                      "nationalId": "12345678912345",
+                      "phone": "phone"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/auth/logout": {
+      "get": {
+        "tags": [
+          "auth"
+        ],
+        "summary": "logout",
+        "description": "logout",
+        "operationId": "logout",
+        "responses": {
+          "200": {
+            "description": "logout",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "message": {
+                      "type": "string",
+                      "example": "Logout successful"
+                    }
+                  }
+                },
+                "examples": {
+                  "logout": {
+                    "value": {
+                      "message": "Logout successful"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/auth/verify/mohamadhassan57546@gmail.com/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YjM3NjUyY2FhODQ4ZTRhNjI0NzcxMSIsImVtYWlsIjoibW9oYW1hZGhhc3NhbjU3NTQ2QGdtYWlsLmNvbSIsInJvbGUiOiJVc2VyIiwiaWF0IjoxNzU2NTkxNjk4LCJleHAiOjE3NTY2NzgwOTh9.y-mPFisrcssqc0QNJJLEZecWKnUdTabprW5pICvAjLE": {
+      "get": {
+        "tags": [
+          "auth"
+        ],
+        "summary": "verfiy",
+        "description": "verfiy",
+        "operationId": "verfiy",
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "email": {
+                    "type": "string",
+                    "example": "mohamadhassan57546@gmail.com"
+                  },
+                  "name": {
+                    "type": "string",
+                    "example": "Mohammed Hassan"
+                  },
+                  "nationalId": {
+                    "type": "string",
+                    "example": "12345678912345"
+                  },
+                  "password": {
+                    "type": "string",
+                    "example": "Abc123$!"
+                  },
+                  "phone": {
+                    "type": "string",
+                    "example": "01122604122"
+                  },
+                  "userImage": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "verfiy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "message": {
+                      "type": "string",
+                      "example": "email verified successfully"
+                    }
+                  }
+                },
+                "examples": {
+                  "verfiy": {
+                    "value": {
+                      "message": "email verified successfully"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/auth/forget-password": {
+      "post": {
+        "tags": [
+          "auth"
+        ],
+        "summary": "forget password",
+        "description": "forget password",
+        "operationId": "forgetPassword",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "email": {
+                    "type": "string",
+                    "example": "mohamadhassan57546@gmail.com"
+                  }
+                }
+              },
+              "examples": {
+                "forget password": {
+                  "value": {
+                    "email": "mohamadhassan57546@gmail.com"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "forget password",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "message": {
+                      "type": "string",
+                      "example": "Password forget successfully, please check your email for verification link"
+                    }
+                  }
+                },
+                "examples": {
+                  "forget password": {
+                    "value": {
+                      "message": "Password forget successfully, please check your email for verification link"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/auth/verify-password": {
+      "post": {
+        "tags": [
+          "auth"
+        ],
+        "summary": "verify password",
+        "description": "verify password",
+        "operationId": "verifyPassword",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "resetCode": {
+                    "type": "string",
+                    "example": "308272"
+                  }
+                }
+              },
+              "examples": {
+                "verify password": {
+                  "value": {
+                    "resetCode": "308272"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "verify password",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "message": {
+                      "type": "string",
+                      "example": "Password verify successfully, you can now set a new password"
+                    }
+                  }
+                },
+                "examples": {
+                  "verify password": {
+                    "value": {
+                      "message": "Password verify successfully, you can now set a new password"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/auth/reset-forget-password": {
+      "post": {
+        "tags": [
+          "auth"
+        ],
+        "summary": "reset forget password",
+        "description": "reset forget password",
+        "operationId": "resetForgetPassword",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "email": {
+                    "type": "string",
+                    "example": "mohamadhassan57546@gmail.com"
+                  },
+                  "newPassword": {
+                    "type": "string",
+                    "example": "Abc123$!"
+                  }
+                }
+              },
+              "examples": {
+                "reset forget password": {
+                  "value": {
+                    "email": "mohamadhassan57546@gmail.com",
+                    "newPassword": "Abc123$!"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reset forget password",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "message": {
+                      "type": "string",
+                      "example": "Password reset successfully, you can now login with your new password"
+                    }
+                  }
+                },
+                "examples": {
+                  "reset forget password": {
+                    "value": {
+                      "message": "Password reset successfully, you can now login with your new password"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/auth/reset-password": {
+      "post": {
+        "tags": [
+          "auth"
+        ],
+        "summary": "reset password",
+        "description": "reset password",
+        "operationId": "resetPassword",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "email": {
+                    "type": "string",
+                    "example": "mohamadhassan57546@gmail.com"
+                  },
+                  "newPassword": {
+                    "type": "string",
+                    "example": "Abc123$!"
+                  },
+                  "oldPassword": {
+                    "type": "string",
+                    "example": "Abc123$!"
+                  }
+                }
+              },
+              "examples": {
+                "reset password": {
+                  "value": {
+                    "email": "mohamadhassan57546@gmail.com",
+                    "newPassword": "Abc123$!",
+                    "oldPassword": "Abc123$!"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "reset password",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "message": {
+                      "type": "string",
+                      "example": "Password reset successfully"
+                    }
+                  }
+                },
+                "examples": {
+                  "reset password": {
+                    "value": {
+                      "message": "Password reset successfully"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/api/train": {
+      "get": {
+        "tags": [
+          "admin",
+          "train"
+        ],
+        "summary": "get-all-trains",
+        "description": "get-all-trains",
+        "operationId": "getAllTrains",
+        "responses": {
+          "200": {
+            "description": "get-all-trains",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "_id": {
+                        "type": "string",
+                        "example": "6893486017b67d32eb0919be"
+                      },
+                      "name": {
+                        "type": "string",
+                        "example": "MEDO"
+                      },
+                      "speed": {
+                        "type": "number",
+                        "example": 223
+                      },
+                      "trainNo": {
+                        "type": "number",
+                        "example": 322
+                      },
+                      "type": {
+                        "type": "string",
+                        "example": "Local"
+                      }
+                    }
+                  },
+                  "example": [
+                    {
+                      "_id": "6893486017b67d32eb0919be",
+                      "name": "MEDO",
+                      "speed": 223,
+                      "trainNo": 322,
+                      "type": "Local"
+                    },
+                    {
+                      "_id": "68a58339a15d31f6c8ec0a3d",
+                      "name": "MEDO",
+                      "speed": 223,
+                      "trainNo": 322,
+                      "type": "Local"
+                    },
+                    {
+                      "_id": "68a5843b9c33acd3ba29695a",
+                      "name": "MEDO",
+                      "speed": 223,
+                      "trainNo": 322,
+                      "type": "Local"
+                    },
+                    {
+                      "_id": "68a595733143ebf007084fcc",
+                      "name": "MEDO",
+                      "speed": 223,
+                      "trainNo": 322,
+                      "type": "Local"
+                    },
+                    {
+                      "_id": "68a729f0d8e64d2c01c3d2f5",
+                      "name": "rusy",
+                      "speed": 293,
+                      "trainNo": 322,
+                      "type": "Local"
+                    },
+                    {
+                      "_id": "68ab3850775ca214d7bebc32",
+                      "name": "Cairo Local",
+                      "speed": 90,
+                      "trainNo": 393,
+                      "type": "Local"
+                    }
+                  ]
+                },
+                "examples": {
+                  "get-all-trains": {
+                    "value": [
+                      {
+                        "_id": "6893486017b67d32eb0919be",
+                        "name": "MEDO",
+                        "speed": 223,
+                        "trainNo": 322,
+                        "type": "Local"
+                      },
+                      {
+                        "_id": "68a58339a15d31f6c8ec0a3d",
+                        "name": "MEDO",
+                        "speed": 223,
+                        "trainNo": 322,
+                        "type": "Local"
+                      },
+                      {
+                        "_id": "68a5843b9c33acd3ba29695a",
+                        "name": "MEDO",
+                        "speed": 223,
+                        "trainNo": 322,
+                        "type": "Local"
+                      },
+                      {
+                        "_id": "68a595733143ebf007084fcc",
+                        "name": "MEDO",
+                        "speed": 223,
+                        "trainNo": 322,
+                        "type": "Local"
+                      },
+                      {
+                        "_id": "68a729f0d8e64d2c01c3d2f5",
+                        "name": "rusy",
+                        "speed": 293,
+                        "trainNo": 322,
+                        "type": "Local"
+                      },
+                      {
+                        "_id": "68ab3850775ca214d7bebc32",
+                        "name": "Cairo Local",
+                        "speed": 90,
+                        "trainNo": 393,
+                        "type": "Local"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/api/train/": {
+      "post": {
+        "tags": [
+          "admin",
+          "train"
+        ],
+        "summary": "create-train",
+        "description": "create-train",
+        "operationId": "createTrain",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string",
+                    "example": "Egypt"
+                  },
+                  "speed": {
+                    "type": "number",
+                    "example": 293
+                  },
+                  "trainNo": {
+                    "type": "number",
+                    "example": 349
+                  },
+                  "type": {
+                    "type": "string",
+                    "example": "Local"
+                  }
+                }
+              },
+              "examples": {
+                "create-train": {
+                  "value": {
+                    "name": "Egypt",
+                    "speed": 293,
+                    "trainNo": 349,
+                    "type": "Local"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "create-train",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "_id": {
+                      "type": "string",
+                      "example": "68b378a6ed648a93fa03abc7"
+                    },
+                    "name": {
+                      "type": "string",
+                      "example": "Egypt"
+                    },
+                    "speed": {
+                      "type": "number",
+                      "example": 293
+                    },
+                    "trainNo": {
+                      "type": "number",
+                      "example": 349
+                    },
+                    "type": {
+                      "type": "string",
+                      "example": "Local"
+                    }
+                  }
+                },
+                "examples": {
+                  "create-train": {
+                    "value": {
+                      "_id": "68b378a6ed648a93fa03abc7",
+                      "name": "Egypt",
+                      "speed": 293,
+                      "trainNo": 349,
+                      "type": "Local"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/api/train/68b378a6ed648a93fa03abc7": {
+      "put": {
+        "tags": [
+          "admin",
+          "train"
+        ],
+        "summary": "update-train-by-id",
+        "description": "update-train-by-id",
+        "operationId": "updateTrainById",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string",
+                    "example": "Cairo Local"
+                  },
+                  "speed": {
+                    "type": "number",
+                    "example": 90
+                  },
+                  "type": {
+                    "type": "string",
+                    "example": "Local"
+                  }
+                }
+              },
+              "examples": {
+                "update-train-by-id": {
+                  "value": {
+                    "name": "Cairo Local",
+                    "speed": 90,
+                    "type": "Local"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "update-train-by-id",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "_id": {
+                      "type": "string",
+                      "example": "68b378a6ed648a93fa03abc7"
+                    },
+                    "name": {
+                      "type": "string",
+                      "example": "Cairo Local"
+                    },
+                    "speed": {
+                      "type": "number",
+                      "example": 90
+                    },
+                    "trainNo": {
+                      "type": "number",
+                      "example": 349
+                    },
+                    "type": {
+                      "type": "string",
+                      "example": "Local"
+                    }
+                  }
+                },
+                "examples": {
+                  "update-train-by-id": {
+                    "value": {
+                      "_id": "68b378a6ed648a93fa03abc7",
+                      "name": "Cairo Local",
+                      "speed": 90,
+                      "trainNo": 349,
+                      "type": "Local"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/api/train/68b37959bc76c2d2995b8315": {
+      "delete": {
+        "tags": [
+          "admin",
+          "train"
+        ],
+        "summary": "delete-train",
+        "description": "delete-train",
+        "operationId": "deleteTrain",
+        "responses": {
+          "200": {
+            "description": "delete-train",
+            "content": {
+              "application/octet-stream": {
+                "examples": {
+                  "delete-train": {
+                    "value": "\"Successful Deleted\""
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/api/train/68ab3850775ca214d7bebc32": {
+      "get": {
+        "tags": [
+          "admin",
+          "train"
+        ],
+        "summary": "get-train-by-id",
+        "description": "get-train-by-id",
+        "operationId": "getTrainById",
+        "responses": {
+          "200": {
+            "description": "get-train-by-id",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "_id": {
+                      "type": "string",
+                      "example": "68ab3850775ca214d7bebc32"
+                    },
+                    "name": {
+                      "type": "string",
+                      "example": "Cairo Local"
+                    },
+                    "speed": {
+                      "type": "number",
+                      "example": 90
+                    },
+                    "trainNo": {
+                      "type": "number",
+                      "example": 393
+                    },
+                    "type": {
+                      "type": "string",
+                      "example": "Local"
+                    }
+                  }
+                },
+                "examples": {
+                  "get-train-by-id": {
+                    "value": {
+                      "_id": "68ab3850775ca214d7bebc32",
+                      "name": "Cairo Local",
+                      "speed": 90,
+                      "trainNo": 393,
+                      "type": "Local"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/api/trailer": {
+      "get": {
+        "tags": [
+          "admin",
+          "trailer"
+        ],
+        "summary": "get-all-trailer",
+        "description": "get-all-trailer",
+        "operationId": "getAllTrailer",
+        "responses": {
+          "200": {
+            "description": "get-all-trailer",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "degree": {
+                        "type": "number",
+                        "example": 1
+                      },
+                      "number": {
+                        "type": "number",
+                        "example": 1
+                      },
+                      "seatNumber": {
+                        "type": "number",
+                        "example": 40
+                      },
+                      "trainNo": {
+                        "type": "number",
+                        "example": 322
+                      },
+                      "type": {
+                        "type": "string",
+                        "example": "VIP"
+                      }
+                    }
+                  },
+                  "example": [
+                    {
+                      "degree": 1,
+                      "number": 1,
+                      "seatNumber": 40,
+                      "trainNo": 322,
+                      "type": "VIP"
+                    },
+                    {
+                      "degree": 1,
+                      "number": 2,
+                      "seatNumber": 40,
+                      "trainNo": 322,
+                      "type": "AC"
+                    },
+                    {
+                      "degree": 1,
+                      "number": 3,
+                      "seatNumber": 40,
+                      "trainNo": 322,
+                      "type": "AC"
+                    },
+                    {
+                      "degree": 1,
+                      "number": 4,
+                      "seatNumber": 40,
+                      "trainNo": 322,
+                      "type": "AC"
+                    },
+                    {
+                      "degree": 1,
+                      "number": 5,
+                      "seatNumber": 40,
+                      "trainNo": 322,
+                      "type": "AC"
+                    },
+                    {
+                      "degree": 1,
+                      "number": 6,
+                      "seatNumber": 40,
+                      "trainNo": 322,
+                      "type": "AC"
+                    },
+                    {
+                      "degree": 1,
+                      "number": 7,
+                      "seatNumber": 40,
+                      "trainNo": 322,
+                      "type": "AC"
+                    },
+                    {
+                      "degree": 1,
+                      "number": 8,
+                      "seatNumber": 40,
+                      "trainNo": 322,
+                      "type": "AC"
+                    },
+                    {
+                      "degree": 2,
+                      "number": 26,
+                      "seatNumber": 60,
+                      "trainNo": 322,
+                      "type": "sleeping"
+                    }
+                  ]
+                },
+                "examples": {
+                  "get-all-trailer": {
+                    "value": [
+                      {
+                        "degree": 1,
+                        "number": 1,
+                        "seatNumber": 40,
+                        "trainNo": 322,
+                        "type": "VIP"
+                      },
+                      {
+                        "degree": 1,
+                        "number": 2,
+                        "seatNumber": 40,
+                        "trainNo": 322,
+                        "type": "AC"
+                      },
+                      {
+                        "degree": 1,
+                        "number": 3,
+                        "seatNumber": 40,
+                        "trainNo": 322,
+                        "type": "AC"
+                      },
+                      {
+                        "degree": 1,
+                        "number": 4,
+                        "seatNumber": 40,
+                        "trainNo": 322,
+                        "type": "AC"
+                      },
+                      {
+                        "degree": 1,
+                        "number": 5,
+                        "seatNumber": 40,
+                        "trainNo": 322,
+                        "type": "AC"
+                      },
+                      {
+                        "degree": 1,
+                        "number": 6,
+                        "seatNumber": 40,
+                        "trainNo": 322,
+                        "type": "AC"
+                      },
+                      {
+                        "degree": 1,
+                        "number": 7,
+                        "seatNumber": 40,
+                        "trainNo": 322,
+                        "type": "AC"
+                      },
+                      {
+                        "degree": 1,
+                        "number": 8,
+                        "seatNumber": 40,
+                        "trainNo": 322,
+                        "type": "AC"
+                      },
+                      {
+                        "degree": 2,
+                        "number": 26,
+                        "seatNumber": 60,
+                        "trainNo": 322,
+                        "type": "sleeping"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/api/trailer/": {
+      "post": {
+        "tags": [
+          "admin",
+          "trailer"
+        ],
+        "summary": "create-trailer",
+        "description": "create-trailer",
+        "operationId": "createTrailer",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "degree": {
+                    "type": "number",
+                    "example": 2
+                  },
+                  "number": {
+                    "type": "number",
+                    "example": 26
+                  },
+                  "trainId": {
+                    "type": "string",
+                    "example": "688e104da68b1c99165fd467"
+                  },
+                  "type": {
+                    "type": "string",
+                    "example": "sleeping"
+                  }
+                }
+              },
+              "examples": {
+                "create-trailer": {
+                  "value": {
+                    "degree": 2,
+                    "number": 26,
+                    "trainId": "688e104da68b1c99165fd467",
+                    "type": "sleeping"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "create-trailer",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "message": {
+                      "type": "string",
+                      "example": "the car already exist"
+                    }
+                  }
+                },
+                "examples": {
+                  "create-trailer": {
+                    "value": {
+                      "message": "the car already exist"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/api/trailer/68a6db522c154941cc2a1625": {
+      "get": {
+        "tags": [
+          "admin",
+          "trailer"
+        ],
+        "summary": "get-trailer-by-id",
+        "description": "get-trailer-by-id",
+        "operationId": "getTrailerById",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "examples": {
+                "get-trailer-by-id": {
+                  "value": ""
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "get-trailer-by-id",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "degree": {
+                      "type": "number",
+                      "example": 2
+                    },
+                    "number": {
+                      "type": "number",
+                      "example": 26
+                    },
+                    "numberSeats": {
+                      "type": "number",
+                      "example": 60
+                    },
+                    "trainNo": {
+                      "type": "number",
+                      "example": 322
+                    },
+                    "type": {
+                      "type": "string",
+                      "example": "sleeping"
+                    }
+                  }
+                },
+                "examples": {
+                  "get-trailer-by-id": {
+                    "value": {
+                      "degree": 2,
+                      "number": 26,
+                      "numberSeats": 60,
+                      "trainNo": 322,
+                      "type": "sleeping"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "admin",
+          "trailer"
+        ],
+        "summary": "update-trailer-by-id",
+        "description": "update-trailer-by-id",
+        "operationId": "updateTrailerById",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "example": "VIP"
+                  }
+                }
+              },
+              "examples": {
+                "update-trailer-by-id": {
+                  "value": {
+                    "type": "VIP"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "update-trailer-by-id",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "degree": {
+                      "type": "number",
+                      "example": 2
+                    },
+                    "number": {
+                      "type": "number",
+                      "example": 26
+                    },
+                    "numberSeats": {
+                      "type": "number",
+                      "example": 60
+                    },
+                    "trainNo": {
+                      "type": "number",
+                      "example": 322
+                    },
+                    "type": {
+                      "type": "string",
+                      "example": "VIP"
+                    }
+                  }
+                },
+                "examples": {
+                  "update-trailer-by-id": {
+                    "value": {
+                      "degree": 2,
+                      "number": 26,
+                      "numberSeats": 60,
+                      "trainNo": 322,
+                      "type": "VIP"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "admin",
+          "trailer"
+        ],
+        "summary": "delete-trailer",
+        "description": "delete-trailer",
+        "operationId": "deleteTrailer",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "example": "VIP"
+                  }
+                }
+              },
+              "examples": {
+                "delete-trailer": {
+                  "value": {
+                    "type": "VIP"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "delete-trailer",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "message": {
+                      "type": "string",
+                      "example": "tmam masa7th"
+                    }
+                  }
+                },
+                "examples": {
+                  "delete-trailer": {
+                    "value": {
+                      "message": "tmam masa7th"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/api/trailer/free-seats/68a6db522c154941cc2a1625": {
+      "get": {
+        "tags": [
+          "admin",
+          "trailer"
+        ],
+        "summary": "get-free-seats",
+        "description": "get-free-seats",
+        "operationId": "getFreeSeats",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "journeyDate": {
+                    "type": "string",
+                    "example": "2025-08-15"
+                  }
+                }
+              },
+              "examples": {
+                "get-free-seats": {
+                  "value": {
+                    "journeyDate": "2025-08-15"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "get-free-seats",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "freeSeats": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "_id": {
+                            "type": "string",
+                            "example": "68a6db522c154941cc2a1626"
+                          },
+                          "seatNumber": {
+                            "type": "number",
+                            "example": 1
+                          }
+                        }
+                      },
+                      "example": [
+                        {
+                          "_id": "68a6db522c154941cc2a1626",
+                          "seatNumber": 1
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1627",
+                          "seatNumber": 2
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1628",
+                          "seatNumber": 3
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1629",
+                          "seatNumber": 4
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a162a",
+                          "seatNumber": 5
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a162b",
+                          "seatNumber": 6
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a162c",
+                          "seatNumber": 7
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a162d",
+                          "seatNumber": 8
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a162e",
+                          "seatNumber": 9
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a162f",
+                          "seatNumber": 10
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1630",
+                          "seatNumber": 11
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1631",
+                          "seatNumber": 12
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1632",
+                          "seatNumber": 13
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1633",
+                          "seatNumber": 14
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1634",
+                          "seatNumber": 15
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1635",
+                          "seatNumber": 16
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1636",
+                          "seatNumber": 17
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1637",
+                          "seatNumber": 18
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1638",
+                          "seatNumber": 19
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1639",
+                          "seatNumber": 20
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a163a",
+                          "seatNumber": 21
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a163b",
+                          "seatNumber": 22
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a163c",
+                          "seatNumber": 23
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a163d",
+                          "seatNumber": 24
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a163e",
+                          "seatNumber": 25
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a163f",
+                          "seatNumber": 26
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1640",
+                          "seatNumber": 27
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1641",
+                          "seatNumber": 28
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1642",
+                          "seatNumber": 29
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1643",
+                          "seatNumber": 30
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1644",
+                          "seatNumber": 31
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1645",
+                          "seatNumber": 32
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1646",
+                          "seatNumber": 33
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1647",
+                          "seatNumber": 34
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1648",
+                          "seatNumber": 35
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1649",
+                          "seatNumber": 36
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a164a",
+                          "seatNumber": 37
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a164b",
+                          "seatNumber": 38
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a164c",
+                          "seatNumber": 39
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a164d",
+                          "seatNumber": 40
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a164e",
+                          "seatNumber": 41
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a164f",
+                          "seatNumber": 42
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1650",
+                          "seatNumber": 43
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1651",
+                          "seatNumber": 44
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1652",
+                          "seatNumber": 45
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1653",
+                          "seatNumber": 46
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1654",
+                          "seatNumber": 47
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1655",
+                          "seatNumber": 48
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1656",
+                          "seatNumber": 49
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1657",
+                          "seatNumber": 50
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1658",
+                          "seatNumber": 51
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1659",
+                          "seatNumber": 52
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a165a",
+                          "seatNumber": 53
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a165b",
+                          "seatNumber": 54
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a165c",
+                          "seatNumber": 55
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a165d",
+                          "seatNumber": 56
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a165e",
+                          "seatNumber": 57
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a165f",
+                          "seatNumber": 58
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1660",
+                          "seatNumber": 59
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1661",
+                          "seatNumber": 60
+                        }
+                      ]
+                    },
+                    "numberOfFreeSeats": {
+                      "type": "number",
+                      "example": 60
+                    }
+                  }
+                },
+                "examples": {
+                  "get-free-seats": {
+                    "value": {
+                      "freeSeats": [
+                        {
+                          "_id": "68a6db522c154941cc2a1626",
+                          "seatNumber": 1
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1627",
+                          "seatNumber": 2
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1628",
+                          "seatNumber": 3
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1629",
+                          "seatNumber": 4
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a162a",
+                          "seatNumber": 5
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a162b",
+                          "seatNumber": 6
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a162c",
+                          "seatNumber": 7
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a162d",
+                          "seatNumber": 8
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a162e",
+                          "seatNumber": 9
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a162f",
+                          "seatNumber": 10
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1630",
+                          "seatNumber": 11
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1631",
+                          "seatNumber": 12
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1632",
+                          "seatNumber": 13
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1633",
+                          "seatNumber": 14
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1634",
+                          "seatNumber": 15
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1635",
+                          "seatNumber": 16
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1636",
+                          "seatNumber": 17
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1637",
+                          "seatNumber": 18
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1638",
+                          "seatNumber": 19
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1639",
+                          "seatNumber": 20
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a163a",
+                          "seatNumber": 21
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a163b",
+                          "seatNumber": 22
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a163c",
+                          "seatNumber": 23
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a163d",
+                          "seatNumber": 24
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a163e",
+                          "seatNumber": 25
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a163f",
+                          "seatNumber": 26
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1640",
+                          "seatNumber": 27
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1641",
+                          "seatNumber": 28
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1642",
+                          "seatNumber": 29
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1643",
+                          "seatNumber": 30
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1644",
+                          "seatNumber": 31
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1645",
+                          "seatNumber": 32
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1646",
+                          "seatNumber": 33
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1647",
+                          "seatNumber": 34
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1648",
+                          "seatNumber": 35
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1649",
+                          "seatNumber": 36
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a164a",
+                          "seatNumber": 37
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a164b",
+                          "seatNumber": 38
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a164c",
+                          "seatNumber": 39
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a164d",
+                          "seatNumber": 40
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a164e",
+                          "seatNumber": 41
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a164f",
+                          "seatNumber": 42
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1650",
+                          "seatNumber": 43
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1651",
+                          "seatNumber": 44
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1652",
+                          "seatNumber": 45
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1653",
+                          "seatNumber": 46
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1654",
+                          "seatNumber": 47
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1655",
+                          "seatNumber": 48
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1656",
+                          "seatNumber": 49
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1657",
+                          "seatNumber": 50
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1658",
+                          "seatNumber": 51
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1659",
+                          "seatNumber": 52
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a165a",
+                          "seatNumber": 53
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a165b",
+                          "seatNumber": 54
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a165c",
+                          "seatNumber": 55
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a165d",
+                          "seatNumber": 56
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a165e",
+                          "seatNumber": 57
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a165f",
+                          "seatNumber": 58
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1660",
+                          "seatNumber": 59
+                        },
+                        {
+                          "_id": "68a6db522c154941cc2a1661",
+                          "seatNumber": 60
+                        }
+                      ],
+                      "numberOfFreeSeats": 60
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/api/journey/": {
+      "get": {
+        "tags": [
+          "admin",
+          "journey"
+        ],
+        "summary": "get-all-journeys",
+        "description": "get-all-journeys",
+        "operationId": "getAllJourneys",
+        "parameters": [
+          {
+            "name": "from",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "example": "Cairo"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "get-all-journeys",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "endTime": {
+                        "type": "string",
+                        "example": "10:0"
+                      },
+                      "from": {
+                        "type": "string",
+                        "example": "Cairo"
+                      },
+                      "number": {
+                        "type": "string",
+                        "example": "101"
+                      },
+                      "price": {
+                        "type": "number",
+                        "example": 90
+                      },
+                      "startTime": {
+                        "type": "string",
+                        "example": "8:45"
+                      },
+                      "to": {
+                        "type": "string",
+                        "example": "Qena"
+                      },
+                      "trainNo": {
+                        "type": "number",
+                        "example": 322
+                      }
+                    }
+                  },
+                  "example": [
+                    {
+                      "endTime": "10:0",
+                      "from": "Cairo",
+                      "price": 90,
+                      "startTime": "8:45",
+                      "to": "Qena",
+                      "trainNo": 322
+                    },
+                    {
+                      "endTime": "12:15",
+                      "from": "Cairo",
+                      "number": "101",
+                      "price": 120,
+                      "startTime": "9:30",
+                      "to": "Alexandria",
+                      "trainNo": 322
+                    }
+                  ]
+                },
+                "examples": {
+                  "get-all-journeys": {
+                    "value": [
+                      {
+                        "endTime": "10:0",
+                        "from": "Cairo",
+                        "price": 90,
+                        "startTime": "8:45",
+                        "to": "Qena",
+                        "trainNo": 322
+                      },
+                      {
+                        "endTime": "12:15",
+                        "from": "Cairo",
+                        "number": "101",
+                        "price": 120,
+                        "startTime": "9:30",
+                        "to": "Alexandria",
+                        "trainNo": 322
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "admin",
+          "journey"
+        ],
+        "summary": "create-journey",
+        "description": "create-journey",
+        "operationId": "createJourney",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "from": {
+                    "type": "string",
+                    "example": "Cairo"
+                  },
+                  "hourEnd": {
+                    "type": "number",
+                    "example": 16
+                  },
+                  "hourStart": {
+                    "type": "number",
+                    "example": 14
+                  },
+                  "minuteEnd": {
+                    "type": "number",
+                    "example": 15
+                  },
+                  "minuteStart": {
+                    "type": "number",
+                    "example": 0
+                  },
+                  "price": {
+                    "type": "number",
+                    "example": 110
+                  },
+                  "to": {
+                    "type": "string",
+                    "example": "Suez"
+                  },
+                  "trainId": {
+                    "type": "string",
+                    "example": "6893486017b67d32eb0919be"
+                  }
+                }
+              },
+              "examples": {
+                "create-journey": {
+                  "value": {
+                    "from": "Cairo",
+                    "hourEnd": 16,
+                    "hourStart": 14,
+                    "minuteEnd": 15,
+                    "minuteStart": 0,
+                    "price": 110,
+                    "to": "Suez",
+                    "trainId": "6893486017b67d32eb0919be"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "create-journey",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "endTime": {
+                      "type": "string",
+                      "example": "16:15"
+                    },
+                    "from": {
+                      "type": "string",
+                      "example": "Cairo"
+                    },
+                    "number": {
+                      "type": "string",
+                      "example": ""
+                    },
+                    "price": {
+                      "type": "number",
+                      "example": 110
+                    },
+                    "startTime": {
+                      "type": "string",
+                      "example": "14:0"
+                    },
+                    "to": {
+                      "type": "string",
+                      "example": "Suez"
+                    },
+                    "trainNo": {
+                      "type": "number",
+                      "example": 322
+                    }
+                  }
+                },
+                "examples": {
+                  "create-journey": {
+                    "value": {
+                      "endTime": "16:15",
+                      "from": "Cairo",
+                      "number": "",
+                      "price": 110,
+                      "startTime": "14:0",
+                      "to": "Suez",
+                      "trainNo": 322
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/api/journey/68a09fcbe1a0f11fde56bd25": {
+      "put": {
+        "tags": [
+          "admin",
+          "journey"
+        ],
+        "summary": "update-journey-by-id",
+        "description": "update-journey-by-id",
+        "operationId": "updateJourneyById",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "to": {
+                    "type": "string",
+                    "example": "Qena"
+                  }
+                }
+              },
+              "examples": {
+                "update-journey-by-id": {
+                  "value": {
+                    "to": "Qena"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "update-journey-by-id",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "endTime": {
+                      "type": "string",
+                      "example": "10:0"
+                    },
+                    "from": {
+                      "type": "string",
+                      "example": "Cairo"
+                    },
+                    "price": {
+                      "type": "number",
+                      "example": 90
+                    },
+                    "startTime": {
+                      "type": "string",
+                      "example": "8:45"
+                    },
+                    "to": {
+                      "type": "string",
+                      "example": "Qena"
+                    },
+                    "trainNo": {
+                      "type": "number",
+                      "example": 322
+                    }
+                  }
+                },
+                "examples": {
+                  "update-journey-by-id": {
+                    "value": {
+                      "endTime": "10:0",
+                      "from": "Cairo",
+                      "price": 90,
+                      "startTime": "8:45",
+                      "to": "Qena",
+                      "trainNo": 322
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/api/journey/68b40d83bc76c2d2995b85db": {
+      "delete": {
+        "tags": [
+          "admin",
+          "journey"
+        ],
+        "summary": "delete-journey",
+        "description": "delete-journey",
+        "operationId": "deleteJourney",
+        "responses": {
+          "200": {
+            "description": "delete-journey",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "message": {
+                      "type": "string",
+                      "example": "successful delete"
+                    }
+                  }
+                },
+                "examples": {
+                  "delete-journey": {
+                    "value": {
+                      "message": "successful delete"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/api/journey/68b40daabc76c2d2995b85df": {
+      "get": {
+        "tags": [
+          "admin",
+          "journey"
+        ],
+        "summary": "get-journey-by-id",
+        "description": "get-journey-by-id",
+        "operationId": "getJourneyById",
+        "responses": {
+          "200": {
+            "description": "get-journey-by-id",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "endTime": {
+                      "type": "string",
+                      "example": "16:15"
+                    },
+                    "from": {
+                      "type": "string",
+                      "example": "Cairo"
+                    },
+                    "number": {
+                      "type": "string",
+                      "example": ""
+                    },
+                    "price": {
+                      "type": "number",
+                      "example": 110
+                    },
+                    "startTime": {
+                      "type": "string",
+                      "example": "14:0"
+                    },
+                    "to": {
+                      "type": "string",
+                      "example": "Suez"
+                    },
+                    "trainNo": {
+                      "type": "number",
+                      "example": 322
+                    }
+                  }
+                },
+                "examples": {
+                  "get-journey-by-id": {
+                    "value": {
+                      "endTime": "16:15",
+                      "from": "Cairo",
+                      "number": "",
+                      "price": 110,
+                      "startTime": "14:0",
+                      "to": "Suez",
+                      "trainNo": 322
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "get-journey-by-id",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "message": {
+                      "type": "string",
+                      "example": "Yasta Batel 3abat El2atr mh mawogod"
+                    }
+                  }
+                },
+                "examples": {
+                  "get-journey-by-id": {
+                    "value": {
+                      "message": "Yasta Batel 3abat El2atr mh mawogod"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/api/ticket/": {
+      "get": {
+        "tags": [
+          "admin",
+          "ticket"
+        ],
+        "summary": "get-my-tickets",
+        "description": "get-my-tickets",
+        "operationId": "getMyTickets",
+        "responses": {
+          "200": {
+            "description": "get-my-tickets",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "degree": {
+                        "type": "number",
+                        "example": 1
+                      },
+                      "endTime": {
+                        "type": "string",
+                        "example": "10:0"
+                      },
+                      "from": {
+                        "type": "string",
+                        "example": "Cairo"
+                      },
+                      "seatNumber": {
+                        "type": "number",
+                        "example": 3
+                      },
+                      "startTime": {
+                        "type": "string",
+                        "example": "8:45"
+                      },
+                      "to": {
+                        "type": "string",
+                        "example": "Qena"
+                      },
+                      "trailerNo": {
+                        "type": "number",
+                        "example": 3
+                      },
+                      "trainNo": {
+                        "type": "number",
+                        "example": 322
+                      },
+                      "type": {
+                        "type": "string",
+                        "example": "AC"
+                      }
+                    }
+                  },
+                  "example": [
+                    {
+                      "degree": 1,
+                      "endTime": "10:0",
+                      "from": "Cairo",
+                      "seatNumber": 3,
+                      "startTime": "8:45",
+                      "to": "Qena",
+                      "trailerNo": 3,
+                      "trainNo": 322,
+                      "type": "AC"
+                    }
+                  ]
+                },
+                "examples": {
+                  "get-my-tickets": {
+                    "value": [
+                      {
+                        "degree": 1,
+                        "endTime": "10:0",
+                        "from": "Cairo",
+                        "seatNumber": 3,
+                        "startTime": "8:45",
+                        "to": "Qena",
+                        "trailerNo": 3,
+                        "trainNo": 322,
+                        "type": "AC"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "admin",
+          "ticket"
+        ],
+        "summary": "create-tickets",
+        "description": "create-tickets",
+        "operationId": "createTickets",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "journeyDate": {
+                    "type": "string",
+                    "example": "2025-08-16"
+                  },
+                  "journeyId": {
+                    "type": "string",
+                    "example": "68a09fcbe1a0f11fde56bd25"
+                  },
+                  "seatNumber": {
+                    "type": "number",
+                    "example": 3
+                  },
+                  "trailerId": {
+                    "type": "string",
+                    "example": "689353924e839e26a1878963"
+                  }
+                }
+              },
+              "examples": {
+                "create-tickets": {
+                  "value": {
+                    "journeyDate": "2025-08-16",
+                    "journeyId": "68a09fcbe1a0f11fde56bd25",
+                    "seatNumber": 3,
+                    "trailerId": "689353924e839e26a1878963"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "create-tickets",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "degree": {
+                      "type": "number",
+                      "example": 1
+                    },
+                    "endTime": {
+                      "type": "string",
+                      "example": "10:0"
+                    },
+                    "from": {
+                      "type": "string",
+                      "example": "Cairo"
+                    },
+                    "journeyDate": {
+                      "type": "string",
+                      "example": "2025-08-16"
+                    },
+                    "seatNumber": {
+                      "type": "number",
+                      "example": 3
+                    },
+                    "startTime": {
+                      "type": "string",
+                      "example": "8:45"
+                    },
+                    "to": {
+                      "type": "string",
+                      "example": "Qena"
+                    },
+                    "trailerNo": {
+                      "type": "number",
+                      "example": 3
+                    },
+                    "trainNo": {
+                      "type": "number",
+                      "example": 322
+                    },
+                    "type": {
+                      "type": "string",
+                      "example": "AC"
+                    }
+                  }
+                },
+                "examples": {
+                  "create-tickets": {
+                    "value": {
+                      "degree": 1,
+                      "endTime": "10:0",
+                      "from": "Cairo",
+                      "journeyDate": "2025-08-16",
+                      "seatNumber": 3,
+                      "startTime": "8:45",
+                      "to": "Qena",
+                      "trailerNo": 3,
+                      "trainNo": 322,
+                      "type": "AC"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/api/ticket/68973812b69836722c7f7361": {
+      "delete": {
+        "tags": [
+          "admin",
+          "ticket"
+        ],
+        "summary": "delete-ticket-by-id",
+        "description": "delete-ticket-by-id",
+        "operationId": "deleteTicketById",
+        "responses": {
+          "200": {
+            "description": "delete-ticket-by-id",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "message": {
+                      "type": "string",
+                      "example": "Successful Delete"
+                    }
+                  }
+                },
+                "examples": {
+                  "delete-ticket-by-id": {
+                    "value": {
+                      "message": "Successful Delete"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/admin/api/ticket/68b3770fed648a93fa03abb9": {
+      "get": {
+        "tags": [
+          "admin",
+          "ticket"
+        ],
+        "summary": "get-all-tickets-for-user",
+        "description": "get-all-tickets-for-user",
+        "operationId": "getAllTicketsForUser",
+        "responses": {
+          "200": {
+            "description": "get-all-tickets-for-user",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "degree": {
+                        "type": "number",
+                        "example": 1
+                      },
+                      "endTime": {
+                        "type": "string",
+                        "example": "10:0"
+                      },
+                      "from": {
+                        "type": "string",
+                        "example": "Cairo"
+                      },
+                      "seatNumber": {
+                        "type": "number",
+                        "example": 3
+                      },
+                      "startTime": {
+                        "type": "string",
+                        "example": "8:45"
+                      },
+                      "to": {
+                        "type": "string",
+                        "example": "Qena"
+                      },
+                      "trailerNo": {
+                        "type": "number",
+                        "example": 3
+                      },
+                      "trainNo": {
+                        "type": "number",
+                        "example": 322
+                      },
+                      "type": {
+                        "type": "string",
+                        "example": "AC"
+                      }
+                    }
+                  },
+                  "example": [
+                    {
+                      "degree": 1,
+                      "endTime": "10:0",
+                      "from": "Cairo",
+                      "seatNumber": 3,
+                      "startTime": "8:45",
+                      "to": "Qena",
+                      "trailerNo": 3,
+                      "trainNo": 322,
+                      "type": "AC"
+                    }
+                  ]
+                },
+                "examples": {
+                  "get-all-tickets-for-user": {
+                    "value": [
+                      {
+                        "degree": 1,
+                        "endTime": "10:0",
+                        "from": "Cairo",
+                        "seatNumber": 3,
+                        "startTime": "8:45",
+                        "to": "Qena",
+                        "trailerNo": 3,
+                        "trainNo": 322,
+                        "type": "AC"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/user/api/train": {
+      "get": {
+        "tags": [
+          "user",
+          "train1"
+        ],
+        "summary": "get-all-trains",
+        "description": "get-all-trains",
+        "operationId": "getAllTrains1",
+        "responses": {
+          "200": {
+            "description": "get-all-trains",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "name": {
+                        "type": "string",
+                        "example": "MEDO"
+                      },
+                      "speed": {
+                        "type": "number",
+                        "example": 223
+                      },
+                      "trainNo": {
+                        "type": "number",
+                        "example": 322
+                      },
+                      "type": {
+                        "type": "string",
+                        "example": "Local"
+                      }
+                    }
+                  },
+                  "example": [
+                    {
+                      "name": "MEDO",
+                      "speed": 223,
+                      "trainNo": 322,
+                      "type": "Local"
+                    },
+                    {
+                      "name": "MEDO",
+                      "speed": 223,
+                      "trainNo": 322,
+                      "type": "Local"
+                    },
+                    {
+                      "name": "MEDO",
+                      "speed": 223,
+                      "trainNo": 322,
+                      "type": "Local"
+                    },
+                    {
+                      "name": "MEDO",
+                      "speed": 223,
+                      "trainNo": 322,
+                      "type": "Local"
+                    },
+                    {
+                      "name": "rusy",
+                      "speed": 293,
+                      "trainNo": 322,
+                      "type": "Local"
+                    },
+                    {
+                      "name": "Cairo Local",
+                      "speed": 90,
+                      "trainNo": 393,
+                      "type": "Local"
+                    }
+                  ]
+                },
+                "examples": {
+                  "get-all-trains": {
+                    "value": [
+                      {
+                        "name": "MEDO",
+                        "speed": 223,
+                        "trainNo": 322,
+                        "type": "Local"
+                      },
+                      {
+                        "name": "MEDO",
+                        "speed": 223,
+                        "trainNo": 322,
+                        "type": "Local"
+                      },
+                      {
+                        "name": "MEDO",
+                        "speed": 223,
+                        "trainNo": 322,
+                        "type": "Local"
+                      },
+                      {
+                        "name": "MEDO",
+                        "speed": 223,
+                        "trainNo": 322,
+                        "type": "Local"
+                      },
+                      {
+                        "name": "rusy",
+                        "speed": 293,
+                        "trainNo": 322,
+                        "type": "Local"
+                      },
+                      {
+                        "name": "Cairo Local",
+                        "speed": 90,
+                        "trainNo": 393,
+                        "type": "Local"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/user/api/train/68ab3850775ca214d7bebc32": {
+      "get": {
+        "tags": [
+          "user",
+          "train1"
+        ],
+        "summary": "get-train-by-id",
+        "description": "get-train-by-id",
+        "operationId": "getTrainById1",
+        "responses": {
+          "200": {
+            "description": "get-train-by-id",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string",
+                      "example": "Cairo Local"
+                    },
+                    "speed": {
+                      "type": "number",
+                      "example": 90
+                    },
+                    "trainNo": {
+                      "type": "number",
+                      "example": 393
+                    },
+                    "type": {
+                      "type": "string",
+                      "example": "Local"
+                    }
+                  }
+                },
+                "examples": {
+                  "get-train-by-id": {
+                    "value": {
+                      "name": "Cairo Local",
+                      "speed": 90,
+                      "trainNo": 393,
+                      "type": "Local"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/user/api/journey/": {
+      "get": {
+        "tags": [
+          "user",
+          "journey1"
+        ],
+        "summary": "get-all-journeys",
+        "description": "get-all-journeys",
+        "operationId": "getAllJourneys1",
+        "parameters": [
+          {
+            "name": "from",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "example": "Cairo"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "examples": {
+                "get-all-journeys": {
+                  "value": ""
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "get-all-journeys",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "endTime": {
+                        "type": "string",
+                        "example": "10:0"
+                      },
+                      "from": {
+                        "type": "string",
+                        "example": "Cairo"
+                      },
+                      "number": {
+                        "type": "string",
+                        "example": "101"
+                      },
+                      "price": {
+                        "type": "number",
+                        "example": 90
+                      },
+                      "startTime": {
+                        "type": "string",
+                        "example": "8:45"
+                      },
+                      "to": {
+                        "type": "string",
+                        "example": "Qena"
+                      },
+                      "trainNo": {
+                        "type": "number",
+                        "example": 322
+                      }
+                    }
+                  },
+                  "example": [
+                    {
+                      "endTime": "10:0",
+                      "from": "Cairo",
+                      "price": 90,
+                      "startTime": "8:45",
+                      "to": "Qena",
+                      "trainNo": 322
+                    },
+                    {
+                      "endTime": "12:15",
+                      "from": "Cairo",
+                      "number": "101",
+                      "price": 120,
+                      "startTime": "9:30",
+                      "to": "Alexandria",
+                      "trainNo": 322
+                    },
+                    {
+                      "endTime": "16:15",
+                      "from": "Cairo",
+                      "number": "",
+                      "price": 110,
+                      "startTime": "14:0",
+                      "to": "Suez",
+                      "trainNo": 322
+                    },
+                    {
+                      "endTime": "16:15",
+                      "from": "Cairo",
+                      "number": "",
+                      "price": 110,
+                      "startTime": "14:0",
+                      "to": "Suez",
+                      "trainNo": 322
+                    }
+                  ]
+                },
+                "examples": {
+                  "get-all-journeys": {
+                    "value": [
+                      {
+                        "endTime": "10:0",
+                        "from": "Cairo",
+                        "price": 90,
+                        "startTime": "8:45",
+                        "to": "Qena",
+                        "trainNo": 322
+                      },
+                      {
+                        "endTime": "12:15",
+                        "from": "Cairo",
+                        "number": "101",
+                        "price": 120,
+                        "startTime": "9:30",
+                        "to": "Alexandria",
+                        "trainNo": 322
+                      },
+                      {
+                        "endTime": "16:15",
+                        "from": "Cairo",
+                        "number": "",
+                        "price": 110,
+                        "startTime": "14:0",
+                        "to": "Suez",
+                        "trainNo": 322
+                      },
+                      {
+                        "endTime": "16:15",
+                        "from": "Cairo",
+                        "number": "",
+                        "price": 110,
+                        "startTime": "14:0",
+                        "to": "Suez",
+                        "trainNo": 322
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/user/api/journey/68b40daabc76c2d2995b85df": {
+      "get": {
+        "tags": [
+          "user",
+          "journey1"
+        ],
+        "summary": "get-journey-by-id",
+        "description": "get-journey-by-id",
+        "operationId": "getJourneyById1",
+        "responses": {
+          "200": {
+            "description": "get-journey-by-id",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "endTime": {
+                      "type": "string",
+                      "example": "16:15"
+                    },
+                    "from": {
+                      "type": "string",
+                      "example": "Cairo"
+                    },
+                    "number": {
+                      "type": "string",
+                      "example": ""
+                    },
+                    "price": {
+                      "type": "number",
+                      "example": 110
+                    },
+                    "startTime": {
+                      "type": "string",
+                      "example": "14:0"
+                    },
+                    "to": {
+                      "type": "string",
+                      "example": "Suez"
+                    },
+                    "trainNo": {
+                      "type": "number",
+                      "example": 322
+                    }
+                  }
+                },
+                "examples": {
+                  "get-journey-by-id": {
+                    "value": {
+                      "endTime": "16:15",
+                      "from": "Cairo",
+                      "number": "",
+                      "price": 110,
+                      "startTime": "14:0",
+                      "to": "Suez",
+                      "trainNo": 322
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/user/api/ticket/": {
+      "get": {
+        "tags": [
+          "user",
+          "ticket1"
+        ],
+        "summary": "get-my-tickets",
+        "description": "get-my-tickets",
+        "operationId": "getMyTickets1",
+        "responses": {
+          "200": {
+            "description": "get-my-tickets",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "degree": {
+                        "type": "number",
+                        "example": 1
+                      },
+                      "endTime": {
+                        "type": "string",
+                        "example": "10:0"
+                      },
+                      "from": {
+                        "type": "string",
+                        "example": "Cairo"
+                      },
+                      "seatNumber": {
+                        "type": "number",
+                        "example": 3
+                      },
+                      "startTime": {
+                        "type": "string",
+                        "example": "8:45"
+                      },
+                      "to": {
+                        "type": "string",
+                        "example": "Qena"
+                      },
+                      "trailerNo": {
+                        "type": "number",
+                        "example": 3
+                      },
+                      "trainNo": {
+                        "type": "number",
+                        "example": 322
+                      },
+                      "type": {
+                        "type": "string",
+                        "example": "AC"
+                      }
+                    }
+                  },
+                  "example": [
+                    {
+                      "degree": 1,
+                      "endTime": "10:0",
+                      "from": "Cairo",
+                      "seatNumber": 3,
+                      "startTime": "8:45",
+                      "to": "Qena",
+                      "trailerNo": 3,
+                      "trainNo": 322,
+                      "type": "AC"
+                    },
+                    {
+                      "degree": 1,
+                      "endTime": "10:0",
+                      "from": "Cairo",
+                      "seatNumber": 9,
+                      "startTime": "8:45",
+                      "to": "Qena",
+                      "trailerNo": 3,
+                      "trainNo": 322,
+                      "type": "AC"
+                    }
+                  ]
+                },
+                "examples": {
+                  "get-my-tickets": {
+                    "value": [
+                      {
+                        "degree": 1,
+                        "endTime": "10:0",
+                        "from": "Cairo",
+                        "seatNumber": 3,
+                        "startTime": "8:45",
+                        "to": "Qena",
+                        "trailerNo": 3,
+                        "trainNo": 322,
+                        "type": "AC"
+                      },
+                      {
+                        "degree": 1,
+                        "endTime": "10:0",
+                        "from": "Cairo",
+                        "seatNumber": 9,
+                        "startTime": "8:45",
+                        "to": "Qena",
+                        "trailerNo": 3,
+                        "trainNo": 322,
+                        "type": "AC"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "user",
+          "ticket1"
+        ],
+        "summary": "create-tickets",
+        "description": "create-tickets",
+        "operationId": "createTickets1",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "journeyDate": {
+                    "type": "string",
+                    "example": "2025-08-16"
+                  },
+                  "journeyId": {
+                    "type": "string",
+                    "example": "68a09fcbe1a0f11fde56bd25"
+                  },
+                  "seatNumber": {
+                    "type": "number",
+                    "example": 9
+                  },
+                  "trailerId": {
+                    "type": "string",
+                    "example": "689353924e839e26a1878963"
+                  }
+                }
+              },
+              "examples": {
+                "create-tickets": {
+                  "value": {
+                    "journeyDate": "2025-08-16",
+                    "journeyId": "68a09fcbe1a0f11fde56bd25",
+                    "seatNumber": 9,
+                    "trailerId": "689353924e839e26a1878963"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "create-tickets",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "degree": {
+                      "type": "number",
+                      "example": 1
+                    },
+                    "endTime": {
+                      "type": "string",
+                      "example": "10:0"
+                    },
+                    "from": {
+                      "type": "string",
+                      "example": "Cairo"
+                    },
+                    "journeyDate": {
+                      "type": "string",
+                      "example": "2025-08-16"
+                    },
+                    "seatNumber": {
+                      "type": "number",
+                      "example": 9
+                    },
+                    "startTime": {
+                      "type": "string",
+                      "example": "8:45"
+                    },
+                    "to": {
+                      "type": "string",
+                      "example": "Qena"
+                    },
+                    "trailerNo": {
+                      "type": "number",
+                      "example": 3
+                    },
+                    "trainNo": {
+                      "type": "number",
+                      "example": 322
+                    },
+                    "type": {
+                      "type": "string",
+                      "example": "AC"
+                    }
+                  }
+                },
+                "examples": {
+                  "create-tickets": {
+                    "value": {
+                      "degree": 1,
+                      "endTime": "10:0",
+                      "from": "Cairo",
+                      "journeyDate": "2025-08-16",
+                      "seatNumber": 9,
+                      "startTime": "8:45",
+                      "to": "Qena",
+                      "trailerNo": 3,
+                      "trainNo": 322,
+                      "type": "AC"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/user/api/ticket/68b410d9838982b9801bcca4": {
+      "get": {
+        "tags": [
+          "user",
+          "ticket1"
+        ],
+        "summary": "get-ticket-by-id",
+        "description": "get-ticket-by-id",
+        "operationId": "getTicketById",
+        "responses": {
+          "200": {
+            "description": "get-my-tickets Copy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "degree": {
+                        "type": "number",
+                        "example": 1
+                      },
+                      "endTime": {
+                        "type": "string",
+                        "example": "10:0"
+                      },
+                      "from": {
+                        "type": "string",
+                        "example": "Cairo"
+                      },
+                      "seatNumber": {
+                        "type": "number",
+                        "example": 9
+                      },
+                      "startTime": {
+                        "type": "string",
+                        "example": "8:45"
+                      },
+                      "to": {
+                        "type": "string",
+                        "example": "Qena"
+                      },
+                      "trailerNo": {
+                        "type": "number",
+                        "example": 3
+                      },
+                      "trainNo": {
+                        "type": "number",
+                        "example": 322
+                      },
+                      "type": {
+                        "type": "string",
+                        "example": "AC"
+                      }
+                    }
+                  },
+                  "example": [
+                    {
+                      "degree": 1,
+                      "endTime": "10:0",
+                      "from": "Cairo",
+                      "seatNumber": 9,
+                      "startTime": "8:45",
+                      "to": "Qena",
+                      "trailerNo": 3,
+                      "trainNo": 322,
+                      "type": "AC"
+                    }
+                  ]
+                },
+                "examples": {
+                  "get-my-tickets Copy": {
+                    "value": [
+                      {
+                        "degree": 1,
+                        "endTime": "10:0",
+                        "from": "Cairo",
+                        "seatNumber": 9,
+                        "startTime": "8:45",
+                        "to": "Qena",
+                        "trailerNo": 3,
+                        "trainNo": 322,
+                        "type": "AC"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "user",
+          "ticket1"
+        ],
+        "summary": "delete-ticket-by-id",
+        "description": "delete-ticket-by-id",
+        "operationId": "deleteTicketById1",
+        "responses": {
+          "200": {
+            "description": "delete-ticket-by-id",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "message": {
+                      "type": "string",
+                      "example": "Successful Delete"
+                    }
+                  }
+                },
+                "examples": {
+                  "delete-ticket-by-id": {
+                    "value": {
+                      "message": "Successful Delete"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/user/api/trailer/689353924e839e26a1878a30": {
+      "get": {
+        "tags": [
+          "user",
+          "trailer1"
+        ],
+        "summary": "get-trailer-by-id",
+        "description": "get-trailer-by-id",
+        "operationId": "getTrailerById1",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "examples": {
+                "get-trailer-by-id": {
+                  "value": ""
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "get-trailer-by-id",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "degree": {
+                      "type": "number",
+                      "example": 1
+                    },
+                    "number": {
+                      "type": "number",
+                      "example": 8
+                    },
+                    "numberSeats": {
+                      "type": "number",
+                      "example": 40
+                    },
+                    "trainNo": {
+                      "type": "number",
+                      "example": 322
+                    },
+                    "type": {
+                      "type": "string",
+                      "example": "AC"
+                    }
+                  }
+                },
+                "examples": {
+                  "get-trailer-by-id": {
+                    "value": {
+                      "degree": 1,
+                      "number": 8,
+                      "numberSeats": 40,
+                      "trainNo": 322,
+                      "type": "AC"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/user/api/trailer/free-seats/689353924e839e26a187893a": {
+      "get": {
+        "tags": [
+          "user",
+          "trailer1"
+        ],
+        "summary": "get-free-seats",
+        "description": "get-free-seats",
+        "operationId": "getFreeSeats1",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "journeyDate": {
+                    "type": "string",
+                    "example": "2025-08-15"
+                  }
+                }
+              },
+              "examples": {
+                "get-free-seats": {
+                  "value": {
+                    "journeyDate": "2025-08-15"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "get-free-seats",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "freeSeats": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "_id": {
+                            "type": "string",
+                            "example": "689353924e839e26a187893b"
+                          },
+                          "busy": {
+                            "type": "boolean",
+                            "example": false
+                          },
+                          "seatNumber": {
+                            "type": "number",
+                            "example": 1
+                          }
+                        }
+                      },
+                      "example": [
+                        {
+                          "_id": "689353924e839e26a187893b",
+                          "busy": false,
+                          "seatNumber": 1
+                        },
+                        {
+                          "_id": "689353924e839e26a187893c",
+                          "busy": false,
+                          "seatNumber": 2
+                        },
+                        {
+                          "_id": "689353924e839e26a187893d",
+                          "busy": false,
+                          "seatNumber": 3
+                        },
+                        {
+                          "_id": "689353924e839e26a187893e",
+                          "busy": false,
+                          "seatNumber": 4
+                        },
+                        {
+                          "_id": "689353924e839e26a187893f",
+                          "busy": false,
+                          "seatNumber": 5
+                        },
+                        {
+                          "_id": "689353924e839e26a1878940",
+                          "busy": false,
+                          "seatNumber": 6
+                        },
+                        {
+                          "_id": "689353924e839e26a1878941",
+                          "busy": false,
+                          "seatNumber": 7
+                        },
+                        {
+                          "_id": "689353924e839e26a1878942",
+                          "busy": false,
+                          "seatNumber": 8
+                        },
+                        {
+                          "_id": "689353924e839e26a1878943",
+                          "busy": false,
+                          "seatNumber": 9
+                        },
+                        {
+                          "_id": "689353924e839e26a1878944",
+                          "busy": false,
+                          "seatNumber": 10
+                        },
+                        {
+                          "_id": "689353924e839e26a1878945",
+                          "busy": false,
+                          "seatNumber": 11
+                        },
+                        {
+                          "_id": "689353924e839e26a1878946",
+                          "busy": false,
+                          "seatNumber": 12
+                        },
+                        {
+                          "_id": "689353924e839e26a1878947",
+                          "busy": false,
+                          "seatNumber": 13
+                        },
+                        {
+                          "_id": "689353924e839e26a1878948",
+                          "busy": false,
+                          "seatNumber": 14
+                        },
+                        {
+                          "_id": "689353924e839e26a1878949",
+                          "busy": false,
+                          "seatNumber": 15
+                        },
+                        {
+                          "_id": "689353924e839e26a187894a",
+                          "busy": false,
+                          "seatNumber": 16
+                        },
+                        {
+                          "_id": "689353924e839e26a187894b",
+                          "busy": false,
+                          "seatNumber": 17
+                        },
+                        {
+                          "_id": "689353924e839e26a187894c",
+                          "busy": false,
+                          "seatNumber": 18
+                        },
+                        {
+                          "_id": "689353924e839e26a187894d",
+                          "busy": false,
+                          "seatNumber": 19
+                        },
+                        {
+                          "_id": "689353924e839e26a187894e",
+                          "busy": false,
+                          "seatNumber": 20
+                        },
+                        {
+                          "_id": "689353924e839e26a187894f",
+                          "busy": false,
+                          "seatNumber": 21
+                        },
+                        {
+                          "_id": "689353924e839e26a1878950",
+                          "busy": false,
+                          "seatNumber": 22
+                        },
+                        {
+                          "_id": "689353924e839e26a1878951",
+                          "busy": false,
+                          "seatNumber": 23
+                        },
+                        {
+                          "_id": "689353924e839e26a1878952",
+                          "busy": false,
+                          "seatNumber": 24
+                        },
+                        {
+                          "_id": "689353924e839e26a1878953",
+                          "busy": false,
+                          "seatNumber": 25
+                        },
+                        {
+                          "_id": "689353924e839e26a1878954",
+                          "busy": false,
+                          "seatNumber": 26
+                        },
+                        {
+                          "_id": "689353924e839e26a1878955",
+                          "busy": false,
+                          "seatNumber": 27
+                        },
+                        {
+                          "_id": "689353924e839e26a1878956",
+                          "busy": false,
+                          "seatNumber": 28
+                        },
+                        {
+                          "_id": "689353924e839e26a1878957",
+                          "busy": false,
+                          "seatNumber": 29
+                        },
+                        {
+                          "_id": "689353924e839e26a1878958",
+                          "busy": false,
+                          "seatNumber": 30
+                        },
+                        {
+                          "_id": "689353924e839e26a1878959",
+                          "busy": false,
+                          "seatNumber": 31
+                        },
+                        {
+                          "_id": "689353924e839e26a187895a",
+                          "busy": false,
+                          "seatNumber": 32
+                        },
+                        {
+                          "_id": "689353924e839e26a187895b",
+                          "busy": false,
+                          "seatNumber": 33
+                        },
+                        {
+                          "_id": "689353924e839e26a187895c",
+                          "busy": false,
+                          "seatNumber": 34
+                        },
+                        {
+                          "_id": "689353924e839e26a187895d",
+                          "busy": false,
+                          "seatNumber": 35
+                        },
+                        {
+                          "_id": "689353924e839e26a187895e",
+                          "busy": false,
+                          "seatNumber": 36
+                        },
+                        {
+                          "_id": "689353924e839e26a187895f",
+                          "busy": false,
+                          "seatNumber": 37
+                        },
+                        {
+                          "_id": "689353924e839e26a1878960",
+                          "busy": false,
+                          "seatNumber": 38
+                        },
+                        {
+                          "_id": "689353924e839e26a1878961",
+                          "busy": false,
+                          "seatNumber": 39
+                        },
+                        {
+                          "_id": "689353924e839e26a1878962",
+                          "busy": false,
+                          "seatNumber": 40
+                        }
+                      ]
+                    },
+                    "numberOfFreeSeats": {
+                      "type": "number",
+                      "example": 40
+                    }
+                  }
+                },
+                "examples": {
+                  "get-free-seats": {
+                    "value": {
+                      "freeSeats": [
+                        {
+                          "_id": "689353924e839e26a187893b",
+                          "busy": false,
+                          "seatNumber": 1
+                        },
+                        {
+                          "_id": "689353924e839e26a187893c",
+                          "busy": false,
+                          "seatNumber": 2
+                        },
+                        {
+                          "_id": "689353924e839e26a187893d",
+                          "busy": false,
+                          "seatNumber": 3
+                        },
+                        {
+                          "_id": "689353924e839e26a187893e",
+                          "busy": false,
+                          "seatNumber": 4
+                        },
+                        {
+                          "_id": "689353924e839e26a187893f",
+                          "busy": false,
+                          "seatNumber": 5
+                        },
+                        {
+                          "_id": "689353924e839e26a1878940",
+                          "busy": false,
+                          "seatNumber": 6
+                        },
+                        {
+                          "_id": "689353924e839e26a1878941",
+                          "busy": false,
+                          "seatNumber": 7
+                        },
+                        {
+                          "_id": "689353924e839e26a1878942",
+                          "busy": false,
+                          "seatNumber": 8
+                        },
+                        {
+                          "_id": "689353924e839e26a1878943",
+                          "busy": false,
+                          "seatNumber": 9
+                        },
+                        {
+                          "_id": "689353924e839e26a1878944",
+                          "busy": false,
+                          "seatNumber": 10
+                        },
+                        {
+                          "_id": "689353924e839e26a1878945",
+                          "busy": false,
+                          "seatNumber": 11
+                        },
+                        {
+                          "_id": "689353924e839e26a1878946",
+                          "busy": false,
+                          "seatNumber": 12
+                        },
+                        {
+                          "_id": "689353924e839e26a1878947",
+                          "busy": false,
+                          "seatNumber": 13
+                        },
+                        {
+                          "_id": "689353924e839e26a1878948",
+                          "busy": false,
+                          "seatNumber": 14
+                        },
+                        {
+                          "_id": "689353924e839e26a1878949",
+                          "busy": false,
+                          "seatNumber": 15
+                        },
+                        {
+                          "_id": "689353924e839e26a187894a",
+                          "busy": false,
+                          "seatNumber": 16
+                        },
+                        {
+                          "_id": "689353924e839e26a187894b",
+                          "busy": false,
+                          "seatNumber": 17
+                        },
+                        {
+                          "_id": "689353924e839e26a187894c",
+                          "busy": false,
+                          "seatNumber": 18
+                        },
+                        {
+                          "_id": "689353924e839e26a187894d",
+                          "busy": false,
+                          "seatNumber": 19
+                        },
+                        {
+                          "_id": "689353924e839e26a187894e",
+                          "busy": false,
+                          "seatNumber": 20
+                        },
+                        {
+                          "_id": "689353924e839e26a187894f",
+                          "busy": false,
+                          "seatNumber": 21
+                        },
+                        {
+                          "_id": "689353924e839e26a1878950",
+                          "busy": false,
+                          "seatNumber": 22
+                        },
+                        {
+                          "_id": "689353924e839e26a1878951",
+                          "busy": false,
+                          "seatNumber": 23
+                        },
+                        {
+                          "_id": "689353924e839e26a1878952",
+                          "busy": false,
+                          "seatNumber": 24
+                        },
+                        {
+                          "_id": "689353924e839e26a1878953",
+                          "busy": false,
+                          "seatNumber": 25
+                        },
+                        {
+                          "_id": "689353924e839e26a1878954",
+                          "busy": false,
+                          "seatNumber": 26
+                        },
+                        {
+                          "_id": "689353924e839e26a1878955",
+                          "busy": false,
+                          "seatNumber": 27
+                        },
+                        {
+                          "_id": "689353924e839e26a1878956",
+                          "busy": false,
+                          "seatNumber": 28
+                        },
+                        {
+                          "_id": "689353924e839e26a1878957",
+                          "busy": false,
+                          "seatNumber": 29
+                        },
+                        {
+                          "_id": "689353924e839e26a1878958",
+                          "busy": false,
+                          "seatNumber": 30
+                        },
+                        {
+                          "_id": "689353924e839e26a1878959",
+                          "busy": false,
+                          "seatNumber": 31
+                        },
+                        {
+                          "_id": "689353924e839e26a187895a",
+                          "busy": false,
+                          "seatNumber": 32
+                        },
+                        {
+                          "_id": "689353924e839e26a187895b",
+                          "busy": false,
+                          "seatNumber": 33
+                        },
+                        {
+                          "_id": "689353924e839e26a187895c",
+                          "busy": false,
+                          "seatNumber": 34
+                        },
+                        {
+                          "_id": "689353924e839e26a187895d",
+                          "busy": false,
+                          "seatNumber": 35
+                        },
+                        {
+                          "_id": "689353924e839e26a187895e",
+                          "busy": false,
+                          "seatNumber": 36
+                        },
+                        {
+                          "_id": "689353924e839e26a187895f",
+                          "busy": false,
+                          "seatNumber": 37
+                        },
+                        {
+                          "_id": "689353924e839e26a1878960",
+                          "busy": false,
+                          "seatNumber": 38
+                        },
+                        {
+                          "_id": "689353924e839e26a1878961",
+                          "busy": false,
+                          "seatNumber": 39
+                        },
+                        {
+                          "_id": "689353924e839e26a1878962",
+                          "busy": false,
+                          "seatNumber": 40
+                        }
+                      ],
+                      "numberOfFreeSeats": 40
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/train": {
+      "get": {
+        "tags": [
+          "guest",
+          "train12"
+        ],
+        "summary": "get-all-trains",
+        "description": "get-all-trains",
+        "operationId": "getAllTrains2",
+        "responses": {
+          "200": {
+            "description": "get-all-trains",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "name": {
+                        "type": "string",
+                        "example": "MEDO"
+                      },
+                      "speed": {
+                        "type": "number",
+                        "example": 223
+                      },
+                      "trainNo": {
+                        "type": "number",
+                        "example": 322
+                      },
+                      "type": {
+                        "type": "string",
+                        "example": "Local"
+                      }
+                    }
+                  },
+                  "example": [
+                    {
+                      "name": "MEDO",
+                      "speed": 223,
+                      "trainNo": 322,
+                      "type": "Local"
+                    },
+                    {
+                      "name": "MEDO",
+                      "speed": 223,
+                      "trainNo": 322,
+                      "type": "Local"
+                    },
+                    {
+                      "name": "MEDO",
+                      "speed": 223,
+                      "trainNo": 322,
+                      "type": "Local"
+                    },
+                    {
+                      "name": "MEDO",
+                      "speed": 223,
+                      "trainNo": 322,
+                      "type": "Local"
+                    },
+                    {
+                      "name": "rusy",
+                      "speed": 293,
+                      "trainNo": 322,
+                      "type": "Local"
+                    },
+                    {
+                      "name": "Cairo Local",
+                      "speed": 90,
+                      "trainNo": 393,
+                      "type": "Local"
+                    }
+                  ]
+                },
+                "examples": {
+                  "get-all-trains": {
+                    "value": [
+                      {
+                        "name": "MEDO",
+                        "speed": 223,
+                        "trainNo": 322,
+                        "type": "Local"
+                      },
+                      {
+                        "name": "MEDO",
+                        "speed": 223,
+                        "trainNo": 322,
+                        "type": "Local"
+                      },
+                      {
+                        "name": "MEDO",
+                        "speed": 223,
+                        "trainNo": 322,
+                        "type": "Local"
+                      },
+                      {
+                        "name": "MEDO",
+                        "speed": 223,
+                        "trainNo": 322,
+                        "type": "Local"
+                      },
+                      {
+                        "name": "rusy",
+                        "speed": 293,
+                        "trainNo": 322,
+                        "type": "Local"
+                      },
+                      {
+                        "name": "Cairo Local",
+                        "speed": 90,
+                        "trainNo": 393,
+                        "type": "Local"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/train/68ab3850775ca214d7bebc32": {
+      "get": {
+        "tags": [
+          "guest",
+          "train12"
+        ],
+        "summary": "get-train-by-id",
+        "description": "get-train-by-id",
+        "operationId": "getTrainById2",
+        "responses": {
+          "200": {
+            "description": "get-train-by-id",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string",
+                      "example": "Cairo Local"
+                    },
+                    "speed": {
+                      "type": "number",
+                      "example": 90
+                    },
+                    "trainNo": {
+                      "type": "number",
+                      "example": 393
+                    },
+                    "type": {
+                      "type": "string",
+                      "example": "Local"
+                    }
+                  }
+                },
+                "examples": {
+                  "get-train-by-id": {
+                    "value": {
+                      "name": "Cairo Local",
+                      "speed": 90,
+                      "trainNo": 393,
+                      "type": "Local"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/journey/": {
+      "get": {
+        "tags": [
+          "guest",
+          "journey12"
+        ],
+        "summary": "get-all-journeys",
+        "description": "get-all-journeys",
+        "operationId": "getAllJourneys2",
+        "parameters": [
+          {
+            "name": "from",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "example": "Cairo"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "get-all-journeys",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "endTime": {
+                        "type": "string",
+                        "example": "10:0"
+                      },
+                      "from": {
+                        "type": "string",
+                        "example": "Cairo"
+                      },
+                      "number": {
+                        "type": "string",
+                        "example": "101"
+                      },
+                      "price": {
+                        "type": "number",
+                        "example": 90
+                      },
+                      "startTime": {
+                        "type": "string",
+                        "example": "8:45"
+                      },
+                      "to": {
+                        "type": "string",
+                        "example": "Qena"
+                      },
+                      "trainNo": {
+                        "type": "number",
+                        "example": 322
+                      }
+                    }
+                  },
+                  "example": [
+                    {
+                      "endTime": "10:0",
+                      "from": "Cairo",
+                      "price": 90,
+                      "startTime": "8:45",
+                      "to": "Qena",
+                      "trainNo": 322
+                    },
+                    {
+                      "endTime": "12:15",
+                      "from": "Cairo",
+                      "number": "101",
+                      "price": 120,
+                      "startTime": "9:30",
+                      "to": "Alexandria",
+                      "trainNo": 322
+                    },
+                    {
+                      "endTime": "16:15",
+                      "from": "Cairo",
+                      "number": "",
+                      "price": 110,
+                      "startTime": "14:0",
+                      "to": "Suez",
+                      "trainNo": 322
+                    },
+                    {
+                      "endTime": "16:15",
+                      "from": "Cairo",
+                      "number": "",
+                      "price": 110,
+                      "startTime": "14:0",
+                      "to": "Suez",
+                      "trainNo": 322
+                    }
+                  ]
+                },
+                "examples": {
+                  "get-all-journeys": {
+                    "value": [
+                      {
+                        "endTime": "10:0",
+                        "from": "Cairo",
+                        "price": 90,
+                        "startTime": "8:45",
+                        "to": "Qena",
+                        "trainNo": 322
+                      },
+                      {
+                        "endTime": "12:15",
+                        "from": "Cairo",
+                        "number": "101",
+                        "price": 120,
+                        "startTime": "9:30",
+                        "to": "Alexandria",
+                        "trainNo": 322
+                      },
+                      {
+                        "endTime": "16:15",
+                        "from": "Cairo",
+                        "number": "",
+                        "price": 110,
+                        "startTime": "14:0",
+                        "to": "Suez",
+                        "trainNo": 322
+                      },
+                      {
+                        "endTime": "16:15",
+                        "from": "Cairo",
+                        "number": "",
+                        "price": 110,
+                        "startTime": "14:0",
+                        "to": "Suez",
+                        "trainNo": 322
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/journey/68b40daabc76c2d2995b85df": {
+      "get": {
+        "tags": [
+          "guest",
+          "journey12"
+        ],
+        "summary": "get-journey-by-id",
+        "description": "get-journey-by-id",
+        "operationId": "getJourneyById2",
+        "responses": {
+          "200": {
+            "description": "get-journey-by-id",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "endTime": {
+                      "type": "string",
+                      "example": "16:15"
+                    },
+                    "from": {
+                      "type": "string",
+                      "example": "Cairo"
+                    },
+                    "number": {
+                      "type": "string",
+                      "example": ""
+                    },
+                    "price": {
+                      "type": "number",
+                      "example": 110
+                    },
+                    "startTime": {
+                      "type": "string",
+                      "example": "14:0"
+                    },
+                    "to": {
+                      "type": "string",
+                      "example": "Suez"
+                    },
+                    "trainNo": {
+                      "type": "number",
+                      "example": 322
+                    }
+                  }
+                },
+                "examples": {
+                  "get-journey-by-id": {
+                    "value": {
+                      "endTime": "16:15",
+                      "from": "Cairo",
+                      "number": "",
+                      "price": 110,
+                      "startTime": "14:0",
+                      "to": "Suez",
+                      "trainNo": 322
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "tags": [
+    {
+      "name": "auth"
+    },
+    {
+      "name": "admin"
+    },
+    {
+      "name": "train"
+    },
+    {
+      "name": "trailer"
+    },
+    {
+      "name": "journey"
+    },
+    {
+      "name": "ticket"
+    },
+    {
+      "name": "user"
+    },
+    {
+      "name": "train1"
+    },
+    {
+      "name": "journey1"
+    },
+    {
+      "name": "ticket1"
+    },
+    {
+      "name": "trailer1"
+    },
+    {
+      "name": "guest"
+    },
+    {
+      "name": "train12"
+    },
+    {
+      "name": "journey12"
+    }
+  ]
+}
